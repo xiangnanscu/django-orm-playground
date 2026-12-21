@@ -1,5 +1,6 @@
 {
   "name": "django-hello-world",
+  "license": "SEE LICENSE IN LICENSE",
   "version": "1.0.0",
   "description": "Django Hello World Project",
   "scripts": {
